@@ -14,7 +14,7 @@ for(const path of walk(docs)){
   content=content.replace(/\/assets\//g,path.endsWith('.css')?'./':'./assets/');
   if (path===join(docs,'index.html')) {
     content=content.replace(/<\/head>/i,'<script src="./demo-preview.js"></script></head>');
-    content=content.replace(/<body([^>]*)>/i,'<body$1><aside aria-label="Demo mode" style="display:block;text-align:center;background:#172b43;color:white;font:600 14px/1.4 system-ui;padding:10px 16px;margin:0">Portfolio demonstration · Sample catalog · No real orders are sent</aside>');
+    content=content.replace(/<body([^>]*)>/i,'<body$1><aside aria-label="Demo mode" style="display:block;text-align:center;background:#172b43;color:white;font:600 14px/1.4 system-ui;padding:10px 16px;margin:0">Portfolio demonstration · Sample catalog · WhatsApp inquiries enabled</aside>');
   }
   writeFileSync(path,content);
 }

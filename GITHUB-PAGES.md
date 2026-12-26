@@ -1,6 +1,6 @@
 # GitHub Pages portfolio demonstration
 
-This repository includes the original editable source and a static demonstration in `docs/`. Original production/storefront source is intact. GitHub Pages is only for portfolio demonstration; the demo script intercepts WhatsApp links, shows the message locally, and blocks real order API calls. No payment or real orders are sent.
+This repository includes the original editable source and a static demonstration in `docs/`. Original production/storefront source is intact. GitHub Pages is a portfolio demonstration with a sample catalog. WhatsApp contact and order-inquiry links open a chat at +93 730 989 820 with a prefilled message; visitors review and send messages in WhatsApp themselves. The demo script blocks backend catalog and order API calls. No payments or confirmed orders are processed by GitHub Pages.
 
 **Publish:** Create a repository on your GitHub account, commit the contents of this folder, and in Settings → Pages set Source to Deploy from a branch, Branch to main and Folder to /docs. Save. The Pages URL appears in Settings after deployment.
 
